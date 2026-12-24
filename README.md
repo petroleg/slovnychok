@@ -1,14 +1,14 @@
-# SlovnychOK
+# VySliv
 
-SlovnychOK is an English-Ukrainian dictionary with flashcards for iPhone and iPad.
+VySliv is an English-Ukrainian dictionary with flashcards for iPhone and iPad.
 
 This repository holds:
 
-- the app's [privacy policy](https://petroleg.github.io/slovnychok/privacy.html) and [support page](https://petroleg.github.io/slovnychok/support.html) (`docs/`, served by GitHub Pages);
-- the dictionary data shipped in the app, published under CC BY-SA 4.0 on the [releases page](https://github.com/petroleg/slovnychok/releases);
-- [issues](https://github.com/petroleg/slovnychok/issues) for support questions and corrections.
+- the app's [privacy policy](https://petroleg.github.io/vysliv/privacy.html) and [support page](https://petroleg.github.io/vysliv/support.html) (`docs/`, served by GitHub Pages);
+- the dictionary data shipped in the app, published under CC BY-SA 4.0 on the [releases page](https://github.com/petroleg/vysliv/releases);
+- [issues](https://github.com/petroleg/vysliv/issues) for support questions and corrections.
 
-The app is free. To support its development, see the [donate page](https://petroleg.github.io/slovnychok/donate.html).
+The app is free. To support its development, see the [donate page](https://petroleg.github.io/vysliv/donate.html).
 
 The app's source code is not part of this repository.
 
