@@ -1,6 +1,6 @@
-# SlovnychOK
+# VySliv
 
-SlovnychOK is an English-Ukrainian dictionary with flashcards for iPhone and iPad.
+VySliv is an English-Ukrainian dictionary with flashcards for iPhone and iPad.
 
 This repository holds:
 
