@@ -5,26 +5,21 @@ VySliv is an English-Ukrainian dictionary with flashcards for iPhone and iPad.
 This repository holds:
 
 - the app's [privacy policy](https://petroleg.github.io/vysliv/privacy.html) and [support page](https://petroleg.github.io/vysliv/support.html) (`docs/`, served by GitHub Pages);
-- the dictionary data shipped in the app, published under CC BY-SA 4.0 on the [releases page](https://github.com/petroleg/vysliv/releases);
+- the license, sources and attribution of the dictionary data shipped in the app (below);
 - [issues](https://github.com/petroleg/vysliv/issues) for support questions and corrections.
 
 The app's source code is not part of this repository.
 
 ## Dictionary data
 
-Each release contains:
-
-| File | Content |
-|---|---|
-| `dictionary.sqlite` | The English-Ukrainian dictionary (SQLite): entries, phrases, senses, examples, levels, relations and learning content |
-| `ngsl-deck.json` | NGSL 1.2 word deck |
+The app ships an English-Ukrainian dictionary database and an NGSL 1.2 word deck. They are not offered as a separate download.
 
 ### License
 
-The dictionary data (`dictionary.sqlite`, `ngsl-deck.json`) is an adaptation of the sources below
+The dictionary data in the app (`dictionary.sqlite`, `ngsl-deck.json`) is an adaptation of the sources below
 and is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/) (full text in `LICENSE`).
 The adaptation combines the sources, adds Ukrainian translations, edits senses and examples, and assigns CEFR levels.
-The pronunciation recordings used by the app are not part of this release; they keep their own licenses (public domain, CC0 or CC BY), listed per file in the `audio` table.
+The pronunciation recordings used by the app keep their own licenses (public domain, CC0 or CC BY), listed per file in the `audio` table.
 
 ### Sources and attribution
 
